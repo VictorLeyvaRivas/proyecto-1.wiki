@@ -1,0 +1,6 @@
+# EJERCICIOS DE GITHUB
+
+<a href="https://cooltext.com"><img src="https://images.cooltext.com/5128455.png" width="878" height="111" alt="QUE ES LA TECNOLOGIA" /></a>
+<br />Image by <a href="https://cooltext.com">Cool Text: Free Logos and Buttons</a> - <a href="https://cooltext.com/Edit-Logo?LogoID=2825210248">Create An Image Just Like This</a> 
+
+La tecnología es el conjunto de conocimientos con las que el hombre desarrolla un mejor entorno, más saludable, agradable y sobre todo cómodo para la optimización de la vida. La tecnología combina la técnica de mejoramiento de un espacio con las distintas revoluciones que se han suscitado en los últimos siglos, específicamente hablando de la revolución industrial, en ella, se marcó un antes y un después en la tecnología, el trabajo a mano paso a ser un trabajo en serie producido por una máquina a base de vapor con la que se movía algún tipo de herramienta y correa de transporte en él, desarrollando así una materia prima en mayor cantidad, mejor presupuesto y de excelente c
